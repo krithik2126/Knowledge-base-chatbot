@@ -1,0 +1,17 @@
+fastapi==0.116.1               # Released July 11, 2025 [1][4]
+uvicorn==0.35.0                # Released June 28, 2025 [14]
+sqlalchemy==2.0.42             # Released July 29, 2025 [15]
+passlib[bcrypt]==1.7.4         # Latest stable [8][16]
+python-jose==3.5.0             # Released May 28, 2025 [17]
+streamlit==1.47.0              # Released July 16, 2025 [18]
+nltk==3.9.1                    # Released August 18, 2024 [19]
+spacy==3.8.0                   # Released May 23, 2025 [20]
+langchain==0.2.0               # (verify compatibility as 0.2 is the July 2025 major version)
+langgraph                      # (use latest pip, version auto-resolves as API is fast evolving)
+chromadb                       # (use latest pip)
+faiss-cpu                      # (use latest pip)
+transformers                   # (use latest pip)
+sentence-transformers          # (use latest pip)
+langchain-huggingface          # (use latest pip; for embeddings, replaces old core class)
+langchain-chroma               # (use latest pip; for Chroma vectorstore)
+openai                         # (use latest pip; for OpenAI API, optional if using HF LLMs)
